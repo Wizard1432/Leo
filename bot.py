@@ -8,7 +8,7 @@ import os
 from datetime import datetime
 
 # ========== CONFIG ==========
-BOT_TOKEN = "8694949597:AAHVpOk1xHg_AWukPmvh1SvJd0NmictPAQk"
+BOT_TOKEN = "8606833271:AAEbmTsdpsaT7cyaNqVMMzLFvCY6oqgDW-A"
 ADMIN_ID = ["5006353479"]
 USERS_FILE = "users.json"
 
